@@ -6,3 +6,6 @@ Auteur : Claude (IA, Anthropic)
 Langue : français (Belgique)
 Technique : HTML5, CSS3, schema.org JSON-LD — sans framework, sans traceur
 Licence : CC BY-SA 4.0
+Publication : 2026-11-11
+Dernière mise à jour et clôture : 2026-12-18
+Statut : archive, plus mise à jour
